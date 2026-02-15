@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { Play, Droplet, Activity } from 'lucide-react';
-import { API_BASE_URL } from '../config';
-
+import { API_BASE_URL } from './config';
 interface SimulationViewProps {
   networkId: string;
 }

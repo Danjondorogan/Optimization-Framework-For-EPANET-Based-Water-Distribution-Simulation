@@ -1,0 +1,20 @@
+  Page 1                                    Sun Feb 15 18:36:10 2026
+
+  ******************************************************************
+  *                           E P A N E T                          *
+  *                   Hydraulic and Water Quality                  *
+  *                   Analysis for Pipe Networks                   *
+  *                         Version 2.2                            *
+  ******************************************************************
+  
+  Analysis begun Sun Feb 15 18:36:10 2026
+
+  WARNING: Negative pressures at 0:00:00 hrs.
+  WARNING: Pump 26 open but exceeds maximum flow at 0:00:00 hrs.
+  WARNING: Pump 27 open but exceeds maximum flow at 0:00:00 hrs.
+   
+  WARNING: Negative pressures at 1:00:00 hrs.
+  WARNING: Pump 26 open but exceeds maximum flow at 1:00:00 hrs.
+  WARNING: Pump 27 open but exceeds maximum flow at 1:00:00 hrs.
+   
+  Analysis ended Sun Feb 15 18:36:10 2026

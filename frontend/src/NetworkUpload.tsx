@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { Upload, FileText, Loader } from 'lucide-react';
-import { API_BASE_URL } from '../config';
+import { API_BASE_URL } from './config';
 
 interface NetworkUploadProps {
   onUpload: (network: any) => void;
@@ -65,7 +65,6 @@ export default function NetworkUpload({ onUpload }: NetworkUploadProps) {
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    e.preventDefault();
     if (e.target.files && e.target.files[0]) {
       handleFile(e.target.files[0]);
     }
